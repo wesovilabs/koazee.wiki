@@ -9,4 +9,5 @@
 - **Arrays operations**: Koazee makes golang easier by taking the hassle out of working with arrays.
 - **Write cleaner code**: Make your code easy to read for other developers.
 - **Handy library**: Big set of implemented operations and much more are on road map. 
- 
+
+> [Getting started](Getting-started.md) 
