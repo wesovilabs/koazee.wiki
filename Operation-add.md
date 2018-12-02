@@ -40,26 +40,39 @@ type Output struct {
 package main
 
 import (
-  "fmt"
-  "github.com/wesovilabs/koazee"
+	"fmt"
+	"github.com/wesovilabs/koazee"
 )
 
-var stream = koazee.StreamOf([]string{"Dog","Cat","Monkey","Rabbit","Turtle"})
+type Food struct {
+	Name    string
+	Healthy bool
+}
+
+var foodSlice = []*Food{
+	{"Vegetables", true},
+	{"Nuts", true},
+	{"Sweets", false},
+}
+
+var stream = koazee.StreamOf(foodSlice)
 
 func main() {
-  out:=stream.At(1)
-  fmt.Println(out.String())
+	stream = stream.Add(&Food{"Fruit", true}).Do()
+	for _, f := range stream.Out().Val().([]*Food) {
+		fmt.Println(f.Name)
+	}
 }
 ```
 [Download](samples/last.go)
 
 ### Benchmark
 
-> Asking for element in a random position
+> Adding a new element in a stream strings
 
 | Test Identifier  | Stream Len |  Speed  |
 |:----|:----|:--------|
-|BenchmarkAtString10-4 |10|160 ns/op|
-|BenchmarkAtString100-4|100|229 ns/op|
-|BenchmarkAtString1000-4|1000|211 ns/op|
-|BenchmarkAtString5000-4|5000|156 ns/op|
+|BenchmarkAddString10-4 |10|718 ns/op|
+|BenchmarkAddString100-4|100|1396 ns/op|
+|BenchmarkAddString1000-4|1000|7561 ns/op|
+|BenchmarkAddString5000-4|5000|44036 ns/op|
