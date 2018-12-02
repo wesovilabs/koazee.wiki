@@ -1,12 +1,25 @@
-### stream.At
+## stream.At
 
-#### Signature
+### Signature
 
 ```go
-func At(index int) (out output)
+func At(index int) (out *Output)
 ```
 **Arguments**
 
 | Name  | Type  | Description  |
 |:------|:------|:-------------|
 | index | int | Index in the stream, from 0-len(stream)-1 |
+
+**Output**
+
+| Name  | Type  | Description  |
+|:------|:------|:-------------|
+| out | *stream.Output | It contains both value and error |
+
+```go
+type Output struct {
+	value reflect.Value
+	error *errors.Error
+}
+```
