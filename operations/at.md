@@ -47,7 +47,7 @@ var numbers = []int{1, 3, 5, 7, 9}
 func main() {
   out := koazee.Stream().
     With(numbers).
-	At(2)
+    At(2)
   fmt.Printf("%d\n", out.Val())
 }
 ```
