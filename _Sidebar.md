@@ -2,7 +2,7 @@
 - [Home](https://github.com/wesovilabs/koazee/wiki/)
 - [Getting Started](https://github.com/wesovilabs/koazee/wiki/Getting-started)
 
-## [Operations](https://github.com/wesovilabs/koazee/wiki/operations)
+#### [Operations](https://github.com/wesovilabs/koazee/wiki/operations)
 - [stream.At](https://github.com/wesovilabs/koazee/wiki/at)
 - [stream.First](https://github.com/wesovilabs/koazee/wiki/first)
 - [stream.Last](https://github.com/wesovilabs/koazee/wiki/last)
