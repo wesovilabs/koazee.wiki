@@ -17,7 +17,7 @@ func (s stream.Stream) At(index int) (out *Output)
 
 | Name  | Type  | Description  |
 |:------|:------|:-------------|
-| out | *stream.Output | It contains both value and error |
+| out | *stream.Output | It's a pointer to the below structure |
 
 ```golang
 type Output struct {
