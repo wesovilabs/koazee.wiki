@@ -26,7 +26,7 @@ func (s stream.Stream) Add(element interface{}) (out stream)
 |:------|:-------------|
 | err.items-nil | The stream is nil|
 | err.invalid-argument | A nil value can not be added in a stream of non-pointers values |
-| err.invalid-argument | Element provide has different type than the elements in the stream |
+| err.invalid-argument | Element type must be the same than the elements in the stream |
 
 ### Example
 
