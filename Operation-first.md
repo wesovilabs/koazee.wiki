@@ -1,4 +1,4 @@
-## stream.At
+## stream.First
 
 > It returns the element in the first position.
 
