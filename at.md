@@ -51,3 +51,6 @@ func main() {
   fmt.Printf("%d\n", out.Val())
 }
 ```
+
+### Benchmark
+
