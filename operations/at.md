@@ -17,7 +17,7 @@ func At(index int) (out *Output)
 |:------|:------|:-------------|
 | out | *stream.Output | It contains both value and error |
 
-```go
+```golang
 type Output struct {
  value reflect.Value
  error *errors.Error
