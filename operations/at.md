@@ -38,17 +38,16 @@ type Output struct {
 package main
 
 import (
-	"fmt"
-	"github.com/wesovilabs/koazee"
+  "fmt"
+  "github.com/wesovilabs/koazee"
 )
 
 var numbers = []int{1, 3, 5, 7, 9}
 
 func main() {
-	out := koazee.Stream().
-		With(numbers).
-		At(2)
-	fmt.Printf("%d\n", out.Val())
-
+  out := koazee.Stream().
+    With(numbers).
+	At(2)
+  fmt.Printf("%d\n", out.Val())
 }
 ```
