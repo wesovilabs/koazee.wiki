@@ -51,7 +51,7 @@ func main() {
 
 ### Benchmark
 
-> Aking for element in the first position
+> Asking for element in the first position
 
 | Test Identifier  | Stream Len |  Speed  |
 |:----|:----|:--------|

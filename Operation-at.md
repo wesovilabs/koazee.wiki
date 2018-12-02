@@ -54,7 +54,7 @@ func main() {
 
 ### Benchmark
 
-> Aking for element in a random position
+> Asking for element in a random position
 
 | Test Identifier  | Stream Len |  Speed  |
 |:----|:----|:--------|
