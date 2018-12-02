@@ -19,7 +19,7 @@ func At(index int) (out *Output)
 
 ```golang
 type Output struct {
- value reflect.Value
- error *errors.Error
+  value reflect.Value
+  error *errors.Error
 }
 ```
