@@ -1,6 +1,6 @@
 ## stream.At
 
-> It returns the element in the stream in the given position.
+> It returns the element in the given position.
 
 ### Signature
 
@@ -54,7 +54,7 @@ func main() {
 
 ### Benchmark
 
-Adding a new element in a stream of strings
+> Adding a new element in a stream of strings
 
 | Test Identifier  | Stream Len |  ns/op  |
 |:----|:----|:--------|
