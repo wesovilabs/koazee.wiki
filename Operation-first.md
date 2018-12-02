@@ -36,17 +36,13 @@ type Output struct {
 package main
 
 import (
-  "fmt"
-  "github.com/wesovilabs/koazee"
+	"fmt"
+	"github.com/wesovilabs/koazee"
 )
 
-var numbers = []int{1, 3, 5, 7, 9}
-
 func main() {
-  out := koazee.Stream().
-    With(numbers).
-    First()
-  fmt.Printf("%d\n", out.Val())
+	out:=koazee.StreamOf([]string{"hello","bye bye","see you later"}).First()
+	fmt.Println(out.String())
 }
 ```
 
