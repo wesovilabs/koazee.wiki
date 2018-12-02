@@ -14,4 +14,5 @@
 - [stream.RemoveDuplicates](https://github.com/wesovilabs/koazee/wiki/Operation-removeDuplicates)
 - [stream.Count](https://github.com/wesovilabs/koazee/wiki/Operation-count)
 - [stream.Contains](https://github.com/wesovilabs/koazee/wiki/Operation-contains)
+#### [IV Benchmark Report](https://github.com/wesovilabs/koazee/wiki/Benchmark-Report)
 
