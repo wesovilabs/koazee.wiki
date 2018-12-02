@@ -19,12 +19,6 @@ func (s stream.Stream) Add(element interface{}) (out stream)
 |:------|:------|:-------------|
 | out | stream.Stream | It returns the stream |
 
-```golang
-type Output struct {
-  value reflect.Value
-  error *errors.Error
-}
-```
 
 ### Errors
 
