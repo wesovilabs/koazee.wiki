@@ -62,11 +62,11 @@ func main() {
 
 ### Benchmark
 
-> Adding a new element in a stream strings
+> Adding a new element in a stream of strings
 
 | Test Identifier  | Stream Len |  Speed  |
 |:-----------------|:-----------|--------:|
 |BenchmarkAddString10-4 |10|718 ns/op|
-|BenchmarkAddString100-4|100|1396 ns/op|
+|BenchmarkAddString100-4|100|1276 ns/op|
 |BenchmarkAddString1000-4|1000|7561 ns/op|
 |BenchmarkAddString5000-4|5000|44036 ns/op|
