@@ -12,6 +12,6 @@
 - [stream.Reduce](https://github.com/wesovilabs/koazee/wiki/Operation-reduce)
 - [stream.ForEach](https://github.com/wesovilabs/koazee/wiki/Operation-foreach)
 - [stream.RemoveDuplicates](https://github.com/wesovilabs/koazee/wiki/Operation-removeDuplicates)
-- [stream.Count](https://github.com/wesovilabs/koazee/wiki/count)
+- [stream.Count](https://github.com/wesovilabs/koazee/wiki/Operation-count)
 - [stream.Contains](https://github.com/wesovilabs/koazee/wiki/contains)
 
