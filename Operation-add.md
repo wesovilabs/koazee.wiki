@@ -1,6 +1,6 @@
 ## stream.Add
 
-> It add a new element in the stream (the element will be added in the last position)
+> It adds a new element in the stream (the element will be added in the last position)
 
 ### Signature
 
@@ -64,7 +64,7 @@ func main() {
 	}
 }
 ```
-[Download](samples/last.go)
+[Download](samples/add.go)
 
 ### Benchmark
 
