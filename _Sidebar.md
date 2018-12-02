@@ -1,9 +1,9 @@
 # Koazee
 #### [I Home](https://github.com/wesovilabs/koazee/wiki/)
 #### [II Getting Started](https://github.com/wesovilabs/koazee/wiki/Getting-started)
-#### [III Operations](https://github.com/wesovilabs/koazee/wiki/operations)
-- [stream.At](https://github.com/wesovilabs/koazee/wiki/at)
-- [stream.First](https://github.com/wesovilabs/koazee/wiki/first)
+#### [III Operations](https://github.com/wesovilabs/koazee/wiki/Operations)
+- [stream.At](https://github.com/wesovilabs/koazee/wiki/Operation-at)
+- [stream.First](https://github.com/wesovilabs/koazee/wiki/Operation-first)
 - [stream.Last](https://github.com/wesovilabs/koazee/wiki/last)
 - [stream.Add](https://github.com/wesovilabs/koazee/wiki/add)
 - [stream.Drop](https://github.com/wesovilabs/koazee/wiki/drop)
