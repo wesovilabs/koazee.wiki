@@ -1,5 +1,7 @@
 ## stream.At
 
+It returns the element in the stream in the given position.
+
 ### Signature
 
 ```go
