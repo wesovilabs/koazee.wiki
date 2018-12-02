@@ -31,6 +31,7 @@ type Output struct {
 | Type  | Description  |
 |:------|:-------------|
 | err.invalid-index | The provided index is not valid, it must be between 0 and len(stream)-1 |
+| err.items-nil | The stream doesn't have elements |
 
 ### Example
 
