@@ -10,4 +10,8 @@
 - **Write cleaner code**: Make your code easy to read for other developers.
 - **Handy library**: Big set of implemented operations and much more are on road map. 
 
-> [Getting started](Getting-started.md) 
+> Visit the [Getting started](https://github.com/wesovilabs/koazee/wiki/Getting-started)
+
+or
+
+> Find out what Koazee can do for you [Operations](https://github.com/wesovilabs/koazee/wiki/Operations) 
