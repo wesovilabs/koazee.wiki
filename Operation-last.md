@@ -54,7 +54,7 @@ func main() {
 > Asking for element in the last position
 
 | Test Identifier  | Stream Len |  Speed  |
-|:----|:----|:--------|
+|:-----------------|:-----------|--------:|
 |BenchmarkLastString10-4 |10|200 ns/op|
 |BenchmarkLastString100-4|100|204 ns/op|
 |BenchmarkLastString1000-4|1000|214 ns/op|

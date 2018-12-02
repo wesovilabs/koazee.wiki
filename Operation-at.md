@@ -57,7 +57,7 @@ func main() {
 > Asking for element in a random position
 
 | Test Identifier  | Stream Len |  Speed  |
-|:----|:----|:--------|
+|:-----------------|:-----------|--------:|
 |BenchmarkAtString10-4 |10|160 ns/op|
 |BenchmarkAtString100-4|100|229 ns/op|
 |BenchmarkAtString1000-4|1000|211 ns/op|

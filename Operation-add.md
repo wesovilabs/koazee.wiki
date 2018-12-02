@@ -71,7 +71,7 @@ func main() {
 > Adding a new element in a stream strings
 
 | Test Identifier  | Stream Len |  Speed  |
-|:----|:----|--------:|
+|:-----------------|:-----------|--------:|
 |BenchmarkAddString10-4 |10|718 ns/op|
 |BenchmarkAddString100-4|100|1396 ns/op|
 |BenchmarkAddString1000-4|1000|7561 ns/op|

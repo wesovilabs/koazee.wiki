@@ -54,7 +54,7 @@ func main() {
 > Asking for element in the first position
 
 | Test Identifier  | Stream Len |  Speed  |
-|:----|:----|:--------|
+|:-----------------|:-----------|--------:|
 |BenchmarkFirstString10-4 |10|235 ns/op|
 |BenchmarkFirstString100-4|100|191 ns/op|
 |BenchmarkFirstString1000-4|1000|370 ns/op|
