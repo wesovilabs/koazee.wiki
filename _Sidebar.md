@@ -8,7 +8,7 @@
 - [stream.Add](https://github.com/wesovilabs/koazee/wiki/Operation-add)
 - [stream.Drop](https://github.com/wesovilabs/koazee/wiki/Operation-drop)
 - [stream.Map](https://github.com/wesovilabs/koazee/wiki/Operation-map)
-- [stream.Filter](https://github.com/wesovilabs/koazee/wiki/filter)
+- [stream.Filter](https://github.com/wesovilabs/koazee/wiki/Operation-filter)
 - [stream.Reduce](https://github.com/wesovilabs/koazee/wiki/reduce)
 - [stream.ForEach](https://github.com/wesovilabs/koazee/wiki/forEach)
 - [stream.RemoveDuplicates](https://github.com/wesovilabs/koazee/wiki/removeDuplicates)
