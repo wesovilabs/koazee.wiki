@@ -56,7 +56,7 @@ func main() {
 
 Adding a new element in a stream of strings
 
-| Id  | Len |  ns/op  |
+| Test Identifier  | Stream Len |  ns/op  |
 |:----|:----|:--------|
 |BenchmarkAtString10-4 |10|160|
 |BenchmarkAtString100-4|100|229|
