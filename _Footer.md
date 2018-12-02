@@ -1,1 +1,1 @@
-@2018 **Koazee** by *Iván Corrales Solera <ivan.corrales.solera@gmail.com>*
+@2018 **Koazee** by *Iván Corrales Solera <developer@wesovilabs.com>*
