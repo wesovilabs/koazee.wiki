@@ -43,7 +43,7 @@ import (
   "github.com/wesovilabs/koazee"
 )
 
-var stream = koazee.StreamOf([]string{"hello","bye bye","see you later"})
+var stream = koazee.StreamOf([]string{"Dog","Cat","Monkey"})
 
 func main() {
   out:=stream.At(1)
