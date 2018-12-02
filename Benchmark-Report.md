@@ -181,3 +181,13 @@ The below tables show the result for running the implemented bechmark tests.
 |BenchmarkContainsString1000NotFound-4 |1000|1650 ns/op|
 |BenchmarkContainsString5000NotFound-4 |5000|8905 ns/op|
 
+### stream.Reverse
+
+> Reversing sequence of elements in a stream of strings
+
+| Test Identifier  | Stream Len |  Speed  |
+|:-----------------|:-----------|--------:|
+|BenchmarkReverseString10-4 |10|477 ns/op|
+|BenchmarkReverseString100-4 |100|1218 ns/op|
+|BenchmarkReverseString1000-4 |1000|7505 ns/op|
+|BenchmarkReverseString5000-4 |5000|37553 ns/op|

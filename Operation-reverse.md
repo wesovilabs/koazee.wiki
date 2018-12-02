@@ -1,6 +1,6 @@
 ## stream.Reverse
 
-> It everses the sequence of the stream elements.
+> It reverses the sequence of the stream elements.
 
 ### Signature
 
