@@ -4,7 +4,7 @@
 #### [III Operations](https://github.com/wesovilabs/koazee/wiki/Operations)
 - [stream.At](https://github.com/wesovilabs/koazee/wiki/Operation-at)
 - [stream.First](https://github.com/wesovilabs/koazee/wiki/Operation-first)
-- [stream.Last](https://github.com/wesovilabs/koazee/wiki/last)
+- [stream.Last](https://github.com/wesovilabs/koazee/wiki/Operation-last)
 - [stream.Add](https://github.com/wesovilabs/koazee/wiki/add)
 - [stream.Drop](https://github.com/wesovilabs/koazee/wiki/drop)
 - [stream.Map](https://github.com/wesovilabs/koazee/wiki/map)
