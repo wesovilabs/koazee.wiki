@@ -5,7 +5,7 @@
 ### Signature
 
 ```go
-func At(index int) (out *Output)
+func (s stream.Stream) At(index int) (out *Output)
 ```
 **Arguments**
 
