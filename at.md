@@ -56,9 +56,9 @@ func main() {
 
 > Adding a new element in a stream of strings
 
-| Test Identifier  | Stream Len |  ns/op  |
+| Test Identifier  | Stream Len |  Speed  |
 |:----|:----|:--------|
-|BenchmarkAtString10-4 |10|160|
-|BenchmarkAtString100-4|100|229|
-|BenchmarkAtString1000-4|1000|211|
-|BenchmarkAtString5000-4|5000|156|
+|BenchmarkAtString10-4 |10|160 ns/op|
+|BenchmarkAtString100-4|100|229 ns/op|
+|BenchmarkAtString1000-4|1000|211 ns/op|
+|BenchmarkAtString5000-4|5000|156 ns/op|
