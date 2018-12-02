@@ -6,7 +6,7 @@
 - [stream.First](https://github.com/wesovilabs/koazee/wiki/Operation-first)
 - [stream.Last](https://github.com/wesovilabs/koazee/wiki/Operation-last)
 - [stream.Add](https://github.com/wesovilabs/koazee/wiki/Operation-add)
-- [stream.Drop](https://github.com/wesovilabs/koazee/wiki/drop)
+- [stream.Drop](https://github.com/wesovilabs/koazee/wiki/Operation-drop)
 - [stream.Map](https://github.com/wesovilabs/koazee/wiki/map)
 - [stream.Filter](https://github.com/wesovilabs/koazee/wiki/filter)
 - [stream.Reduce](https://github.com/wesovilabs/koazee/wiki/reduce)
