@@ -1,4 +1,4 @@
-## stream.First
+## stream.Last
 
 > It returns the element in the last position.
 
