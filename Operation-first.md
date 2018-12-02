@@ -52,7 +52,7 @@ func main() {
 
 ### Benchmark
 
-> Adding a new element in a stream of strings
+> Aking for element in the first position
 
 | Test Identifier  | Stream Len |  Speed  |
 |:----|:----|:--------|
