@@ -73,7 +73,7 @@ func main() {
 | Test Identifier  | Stream Len |  Speed  |
 |:-----------------|:-----------|--------:|
 |BenchmarkFilterNumbers10LenIsEven-4 |10|850 ns/op|
-|BenchmarkFilterNumbers100LenIsEven-4 |10|1785 ns/op|
-|BenchmarkFilterNumbers1000LenIsEven-4 |10|17190 ns/op|
-|BenchmarkFilterNumbers5000LenIsEven-4 |10|26437 ns/op|
+|BenchmarkFilterNumbers100LenIsEven-4 |100|1785 ns/op|
+|BenchmarkFilterNumbers1000LenIsEven-4 |1000|17190 ns/op|
+|BenchmarkFilterNumbers5000LenIsEven-4 |5000|26437 ns/op|
 

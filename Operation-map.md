@@ -68,7 +68,7 @@ func main() {
 | Test Identifier  | Stream Len |  Speed  |
 |:-----------------|:-----------|--------:|
 |BenchmarkReduceInt10Sum-4 |10|324 ns/op|
-|BenchmarkReduceInt100Sum-4 |10|629 ns/op|
-|BenchmarkReduceInt1000Sum-4 |10|3782 ns/op|
-|BenchmarkReduceInt5000Sum-4 |10|9533 ns/op|
+|BenchmarkReduceInt100Sum-4 |100|629 ns/op|
+|BenchmarkReduceInt1000Sum-4 |1000|3782 ns/op|
+|BenchmarkReduceInt5000Sum-4 |5000|9533 ns/op|
 |
