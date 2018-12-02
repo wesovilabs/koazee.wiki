@@ -54,3 +54,10 @@ func main() {
 
 ### Benchmark
 
+Adding a new element in a stream of strings
+| Id  | Len |  ns/op  |
+|:----|:----|:--------|
+BenchmarkAtString10-4 |10|160|
+BenchmarkAtString100-4|100|229|
+BenchmarkAtString1000-4|1000|211|
+BenchmarkAtString5000-4|5000|156|
