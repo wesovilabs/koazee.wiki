@@ -50,6 +50,7 @@ func main() {
   fmt.Println(out.String())
 }
 ```
+[Download](samples/last.go)
 
 ### Benchmark
 
