@@ -5,6 +5,7 @@
 - [stream.At](https://github.com/wesovilabs/koazee/wiki/Operation-at)
 - [stream.First](https://github.com/wesovilabs/koazee/wiki/Operation-first)
 - [stream.Last](https://github.com/wesovilabs/koazee/wiki/Operation-last)
+- [stream.Pop](https://github.com/wesovilabs/koazee/wiki/Operation-pop)
 - [stream.Add](https://github.com/wesovilabs/koazee/wiki/Operation-add)
 - [stream.Drop](https://github.com/wesovilabs/koazee/wiki/Operation-drop)
 - [stream.Map](https://github.com/wesovilabs/koazee/wiki/Operation-map)
