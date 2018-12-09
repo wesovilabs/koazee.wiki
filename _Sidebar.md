@@ -8,6 +8,7 @@
 - [stream.Pop](https://github.com/wesovilabs/koazee/wiki/Operation-pop)
 - [stream.Add](https://github.com/wesovilabs/koazee/wiki/Operation-add)
 - [stream.Drop](https://github.com/wesovilabs/koazee/wiki/Operation-drop)
+- [DeleteAt](https://github.com/wesovilabs/koazee/wiki/Operation-deleteAt)
 - [stream.Map](https://github.com/wesovilabs/koazee/wiki/Operation-map)
 - [stream.Filter](https://github.com/wesovilabs/koazee/wiki/Operation-filter)
 - [stream.Reduce](https://github.com/wesovilabs/koazee/wiki/Operation-reduce)

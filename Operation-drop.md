@@ -66,16 +66,16 @@ func main() {
 
 | Test Identifier  | Stream Len |  Speed  |
 |:-----------------|:-----------|--------:|
-|BenchmarkAddString10-4 |10|686 ns/op|
-|BenchmarkAddString100-4|100|850 ns/op|
-|BenchmarkAddString1000-4|1000|2086 ns/op|
-|BenchmarkAddString5000-4|5000|10275 ns/op|
+|BenchmarkAddString10-4 |10|976 ns/op|
+|BenchmarkAddString100-4|100|1571 ns/op|
+|BenchmarkAddString1000-4|1000|11506 ns/op|
+|BenchmarkAddString5000-4|5000|42881 ns/op|
 
 > Remove an element (that does not exist) from a stream of strings
 
 | Test Identifier  | Stream Len |  Speed  |
 |:-----------------|:-----------|--------:|
-|BenchmarkDropString10UnExistingElement-4 |10|584 ns/op|
-|BenchmarkDropString100UnExistingElement-4|100|711 ns/op|
-|BenchmarkDropString1000UnExistingElement-4|1000|1393 ns/op|
-|BenchmarkDropString5000UnExistingElement-4|5000|3763 ns/op|
+|BenchmarkDropString10UnExistingElement-4 |10|706 ns/op|
+|BenchmarkDropString100UnExistingElement-4|100|1580 ns/op|
+|BenchmarkDropString1000UnExistingElement-4|1000|9650 ns/op|
+|BenchmarkDropString5000UnExistingElement-4|5000|36940 ns/op|
