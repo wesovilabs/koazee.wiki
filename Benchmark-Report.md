@@ -191,3 +191,14 @@ The below tables show the result for running the implemented bechmark tests.
 |BenchmarkReverseString100-4 |100|1218 ns/op|
 |BenchmarkReverseString1000-4 |1000|7505 ns/op|
 |BenchmarkReverseString5000-4 |5000|37553 ns/op|
+
+### stream.Take
+
+> Taking the elements between positions 1 and len-1
+
+| Test Identifier  | Stream Len |  Speed  |
+|:-----------------|:-----------|--------:|
+|BenchmarkTakeNumbers1000Between1and9-4 |10|326 ns/op|
+|BenchmarkTakeNumbers1000Between1and99-4 |100|323 ns/op|
+|BenchmarkTakeNumbers1000Between1and999-4 |1000|335 ns/op|
+|BenchmarkTakeNumbers2500etween1and2499-4 |5000|321 ns/op|
