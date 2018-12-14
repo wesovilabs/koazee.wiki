@@ -7,6 +7,7 @@
 - [stream.Last](https://github.com/wesovilabs/koazee/wiki/Operation-last)
 - [stream.Pop](https://github.com/wesovilabs/koazee/wiki/Operation-pop)
 - [stream.Add](https://github.com/wesovilabs/koazee/wiki/Operation-add)
+- [stream.Set](https://github.com/wesovilabs/koazee/wiki/Operation-set)
 - [stream.Drop](https://github.com/wesovilabs/koazee/wiki/Operation-drop)
 - [stream.DeleteAt](https://github.com/wesovilabs/koazee/wiki/Operation-deleteAt)
 - [stream.Take](https://github.com/wesovilabs/koazee/wiki/Operation-take)
