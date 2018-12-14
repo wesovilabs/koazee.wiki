@@ -202,3 +202,62 @@ The below tables show the result for running the implemented bechmark tests.
 |BenchmarkTakeNumbers1000Between1and99-4 |100|323 ns/op|
 |BenchmarkTakeNumbers1000Between1and999-4 |1000|335 ns/op|
 |BenchmarkTakeNumbers2500etween1and2499-4 |5000|321 ns/op|
+
+### stream.LastIndexOf
+
+> LastIndexOf the first element in the stream
+
+| Test Identifier  | Stream Len |  Speed  |
+|:-----------------|:-----------|--------:|
+|BenchmarkLastIndexOfString10FirstElement-4 |10|274 ns/op|
+|BenchmarkLastIndexOfString100FirstElement-4|100|325 ns/op|
+|BenchmarkLastIndexOfString1000FirstElement-4|1000|582 ns/op|
+|BenchmarkLastIndexOfString5000FirstElement-4|5000|3832 ns/op|
+
+
+> LastIndexOf the last element in the stream
+
+| Test Identifier  | Stream Len |  Speed  |
+|:-----------------|:-----------|--------:|
+|BenchmarkLastIndexOfString10LastElement-4 |10|275 ns/op|
+|BenchmarkLastIndexOfString100LastElement-4|100|279 ns/op|
+|BenchmarkLastIndexOfString1000LastElement-4|1000|280 ns/op|
+|BenchmarkLastIndexOfString5000LastElement-4|5000|279 ns/op|
+
+> LastIndexOf a non found element
+
+| Test Identifier  | Stream Len |  Speed  |
+|:-----------------|:-----------|--------:|
+|BenchmarkLastIndexOfString10NotFound-4 |10|243 ns/op|
+|BenchmarkLastIndexOfString100NotFound-4|100|361 ns/op|
+|BenchmarkLastIndexOfString1000NotFound-4|1000|1433 ns/op|
+|BenchmarkLastIndexOfString5000NotFound-4|5000|7267 ns/op|
+
+### stream.IndexOf
+
+> IndexOf the first element in the stream
+
+| Test Identifier  | Stream Len |  Speed  |
+|:-----------------|:-----------|--------:|
+|BenchmarkIndexOfString10FirstElement-4 |10|275 ns/op|
+|BenchmarkIndexOfString100FirstElement-4|100|277 ns/op|
+|BenchmarkIndexOfString1000FirstElement-4|1000|280 ns/op|
+|BenchmarkIndexOfString5000FirstElement-4|5000|276 ns/op|
+
+> IndexOf the last element in the stream
+
+| Test Identifier  | Stream Len |  Speed  |
+|:-----------------|:-----------|--------:|
+|BenchmarkIndexOfString10LastElement-4 |10|273 ns/op|
+|BenchmarkIndexOfString100LastElement-4|100|327 ns/op|
+|BenchmarkIndexOfString1000LastElement-4|1000|764 ns/op|
+|BenchmarkIndexOfString5000LastElement-4|5000|3687 ns/op|
+
+> IndexOf a non found element
+
+| Test Identifier  | Stream Len |  Speed  |
+|:-----------------|:-----------|--------:|
+|BenchmarkIndexOfString10NotFound-4 |10|266 ns/op|
+|BenchmarkIndexOfString100NotFound-4|100|337 ns/op|
+|BenchmarkIndexOfString1000NotFound-4|1000|1248 ns/op|
+|BenchmarkIndexOfString5000NotFound-4|5000|7288 ns/op|

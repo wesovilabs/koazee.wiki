@@ -13,6 +13,7 @@
 - [stream.ForEach](https://github.com/wesovilabs/koazee/wiki/Operation-foreach)
 - [stream.IndexOf](https://github.com/wesovilabs/koazee/wiki/Operation-indexOf)
 - [stream.Last](https://github.com/wesovilabs/koazee/wiki/Operation-last)
+- [stream.LastIndexOf](https://github.com/wesovilabs/koazee/wiki/Operation-lastIndexOf)
 - [stream.Map](https://github.com/wesovilabs/koazee/wiki/Operation-map)
 - [stream.Pop](https://github.com/wesovilabs/koazee/wiki/Operation-pop)
 - [stream.Reduce](https://github.com/wesovilabs/koazee/wiki/Operation-reduce)

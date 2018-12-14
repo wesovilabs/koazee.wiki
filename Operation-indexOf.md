@@ -1,4 +1,4 @@
-## stream.Drop
+## stream.IndexOf
 
 > It returns the index of the given element in the stream
 
@@ -52,7 +52,7 @@ func main() {
 	fmt.Println(index)
 }
 ```
-[Download](samples/drop.go)
+[Download](samples/indexof.go)
 
 ### Benchmark
 
