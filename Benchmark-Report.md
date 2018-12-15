@@ -233,6 +233,17 @@ The below tables show the result for running the implemented bechmark tests.
 |BenchmarkLastIndexOfString1000NotFound-4|1000|1433 ns/op|
 |BenchmarkLastIndexOfString5000NotFound-4|5000|7267 ns/op|
 
+### stream.Set
+
+> Repleace element in position 0
+
+| Test Identifier  | Stream Len |  Speed  |
+|:-----------------|:-----------|--------:|
+|BenchmarkSetString10-4 |10|771 ns/op|
+|BenchmarkSetString100-4|100|1451 ns/op|
+|BenchmarkSetString1000-4|1000|6717 ns/op|
+|BenchmarkSetString5000-4|5000|32890 ns/op|
+
 ### stream.IndexOf
 
 > IndexOf the first element in the stream

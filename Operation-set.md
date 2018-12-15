@@ -67,7 +67,7 @@ func main() {
 
 | Test Identifier  | Stream Len |  Speed  |
 |:-----------------|:-----------|--------:|
-|BenchmarkSetString10-4 |10|625 ns/op|
-|BenchmarkSetString100-4|100|589 ns/op|
-|BenchmarkSetString1000-4|1000|540 ns/op|
-|BenchmarkSetString5000-4|5000|541 ns/op|
+|BenchmarkSetString10-4 |10|771 ns/op|
+|BenchmarkSetString100-4|100|1451 ns/op|
+|BenchmarkSetString1000-4|1000|6717 ns/op|
+|BenchmarkSetString5000-4|5000|32890 ns/op|
